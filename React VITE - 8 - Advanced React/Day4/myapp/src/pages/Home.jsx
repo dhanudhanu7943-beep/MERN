@@ -13,8 +13,34 @@ const Home = () => {
     
    </div>
 
+<div>
+<div className="flex justify-between items-center bg-amber-50 h-80 ">
+   <div className="h-60 w-60 border-2 border-black m-7">
+    <img src=""></img>
+   </div>
+
+
+   <div className="h-60 w-60 border-2 border-black">
+    <img src="./Image/choco1.jpg"></img>
+   </div>
+
+
+   <div className="h-60 w-60 border-2 border-black ">
+    <img src="./Image/choco.jpg"></img>
+   </div>
+
+   <div className="h-60 w-60 border-2 border-black ">
+    <img src="./Image/choco.jpg"></img>
+   </div>
+   
+
+</div>
+</div>
     </>
   )
 }
+
+
+
 
 export default Home
