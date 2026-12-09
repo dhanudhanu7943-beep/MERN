@@ -38,14 +38,13 @@ const Searchproduct = () => {
  if(search){
 
     searchProduct = searchProduct.filter((e,i)=>e.title.toLowerCase().includes(search.toLowerCase()))
-    //console.log(searchProduct);
+ 
     
  }
 
 
  const DuplicateRemove =   [...new Set(showDatas.map((e)=>e.category))]           
 
-//  console.log(DuplicateRemove);
  
 const handleCat = (e) => {
 
